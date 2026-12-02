@@ -47,7 +47,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/sahan-perera-64183b204/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:sahanpereraperera@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://sahanperera.verce.app"><img src="https://img.shields.io/badge/Live_Client_Site-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://sahanperera.vercel.app"><img src="https://img.shields.io/badge/Live_Client_Site-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://doi.org/10.14254/jems.2025.10-1.11"><img src="https://img.shields.io/badge/DOI-Published_Research-B31B1B?style=for-the-badge&logo=doi&logoColor=white" alt="DOI"></a>
 </p>
 
